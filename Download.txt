@@ -70,7 +70,7 @@
 +.hdtime.org
 +.hdupt.com
 +.hdvideo.one
-+ hdwing.org
++.hdwing.org
 +.hdzone.me
 +.hhanclub.top
 +.hitpt.com
