@@ -19,5 +19,7 @@
 +rules:
   - DOMAIN-SUFFIX,030799.xyz,DIRECT
   - DOMAIN-SUFFIX,ymette.com,DIRECT
+  - DOMAIN-SUFFIX,zhetaoke.com,DIRECT
+  - DOMAIN-SUFFIX,zhetaoke.cn,DIRECT
   - RULE-SET,pt,直接连接
   - RULE-SET,ptD,直接连接
